@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070d18">
+<title>HAFIZH RESIDENTIAL PROXY CHECKER</title>
+<style>
+:root{color-scheme:dark;--bg:#070d18;--panel:#0d1728;--panel2:#101e33;--line:#1c3556;--blue:#2495ff;--cyan:#57d7ff;--muted:#8da4c2;--text:#eaf4ff;--green:#37d6a0;--red:#ff6b7e}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#12315b 0,transparent 48%),var(--bg);color:var(--text);font:14px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+.wrap{width:min(1120px,100%);margin:auto;padding:24px 18px 48px}.top{display:flex;align-items:center;gap:13px;margin-bottom:26px}.logo{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#168bff,#1745b9);box-shadow:0 0 28px #168bff55;font-weight:900;font-size:18px}.brand{min-width:0}.brand h1{font-size:clamp(15px,3vw,21px);letter-spacing:.06em;margin:0;font-weight:850}.brand p{color:var(--muted);font-size:12px;margin:3px 0 0}.status-pill{margin-left:auto;border:1px solid #1d735f;background:#0d2a29;color:#66e9be;padding:7px 10px;border-radius:99px;font-size:11px;white-space:nowrap}
+.hero{border:1px solid #1c4774;border-radius:22px;padding:24px;background:linear-gradient(125deg,#102746,#0c1729 65%);box-shadow:0 16px 55px #0005;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;background:#168bff17;filter:blur(10px);right:-85px;top:-120px}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:.16em;font-weight:800}.hero h2{font-size:clamp(23px,5vw,34px);margin:8px 0 5px;letter-spacing:-.03em}.hero p{color:#9db3ce;margin:0 0 20px}.search{display:flex;gap:9px;position:relative;z-index:1}.search input{flex:1;min-width:0;background:#071323;border:1px solid #25476d;border-radius:12px;color:white;padding:14px 15px;outline:none;font:inherit}.search input:focus{border-color:var(--blue);box-shadow:0 0 0 3px #168bff20}.btn{border:0;border-radius:12px;padding:0 18px;background:linear-gradient(135deg,#168bff,#2860e8);color:white;font-weight:800;font:inherit;cursor:pointer;box-shadow:0 6px 20px #147cff35}.btn:disabled{opacity:.55;cursor:wait}.hint{font-size:11px;color:#8199b7;margin-top:10px}.section-head{display:flex;align-items:center;justify-content:space-between;margin:25px 2px 12px}.section-head h3{font-size:13px;letter-spacing:.12em;margin:0;color:#b9d7f8}.subtle{font-size:11px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{background:linear-gradient(145deg,#101d30,#0b1524);border:1px solid var(--line);border-radius:16px;padding:16px;min-width:0}.card-label{color:#8ca8c9;font-size:11px;text-transform:uppercase;letter-spacing:.09em}.value{font-size:17px;font-weight:750;margin-top:7px;overflow-wrap:anywhere}.value.big{font-size:clamp(20px,4vw,28px);color:#fff}.muted{color:var(--muted);font-size:11px;margin-top:5px}.ip-card{grid-column:span 2}.ip-line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.actions{display:flex;gap:7px;margin-left:auto}.small-btn{background:#102945;border:1px solid #24517d;color:#9bd4ff;border-radius:8px;padding:7px 10px;font-size:11px;cursor:pointer}.status{display:inline-flex;align-items:center;gap:6px;border-radius:30px;padding:5px 9px;font-size:11px;font-weight:700;background:#172b42;color:#b9d8f8}.status.good{background:#0d302b;color:#68e6b9}.status.bad{background:#3a1d2a;color:#ff9eae}.status.na{color:#9aabc0}.detection{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.detect{padding:13px;border-radius:12px;background:#0a1422;border:1px solid #1a304b}.detect .name{font-size:12px;color:#9ab0ca}.detect .status{margin-top:9px}.error{display:none;padding:12px 14px;margin-top:12px;border-radius:10px;border:1px solid #703344;background:#321a26;color:#ffb3bf}.footer{margin-top:22px;text-align:center;color:#607895;font-size:11px}.loader{display:inline-block;width:13px;height:13px;border:2px solid #ffffff55;border-top-color:white;border-radius:50%;animation:spin .7s linear infinite;vertical-align:middle;margin-right:7px}@keyframes spin{to{transform:rotate(360deg)}}.skeleton{color:#6c85a4}
+@media(max-width:700px){.wrap{padding:17px 13px 35px}.hero{padding:19px 16px;border-radius:18px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.card{padding:13px}.ip-card{grid-column:span 2}.detection{grid-template-columns:repeat(2,minmax(0,1fr))}.value{font-size:15px}.actions{margin-left:0}.ip-line{align-items:flex-start}.status-pill{font-size:10px;padding:6px 8px}}
+@media(max-width:390px){.search{flex-direction:column}.btn{padding:13px}.detection{grid-template-columns:1fr 1fr}.status-pill{display:none}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="top"><div class="logo">H</div><div class="brand"><h1>HAFIZH <span style="color:#55bfff">PROXY CHECKER</span></h1><p>Residential IP intelligence dashboard</p></div><div class="status-pill">● SYSTEM ONLINE</div></header>
+<section class="hero"><div class="eyebrow">NETWORK INTELLIGENCE / 01</div><h2>Know your IP. Understand your network.</h2><p>Check public IP details, geolocation and proxy intelligence.</p>
+<div class="search"><input id="ipInput" type="text" placeholder="Enter public IP (optional — your IP by default)" autocomplete="off" spellcheck="false"><button class="btn" id="checkBtn" onclick="checkIP()">Check IP ↗</button></div><div class="hint">Leave empty to check the public IP seen by the server. Only public IP addresses are accepted.</div><div class="error" id="error"></div></section>
+<div class="section-head"><h3>IP INFORMATION</h3><span class="subtle" id="checkedAt">Waiting for check</span></div>
+<section class="grid">
+<div class="card ip-card"><div class="card-label">Public IP Address</div><div class="ip-line"><div class="value big" id="ip">—</div><div class="actions"><button class="small-btn" onclick="copyValue('ip')">Copy IP</button><button class="small-btn" onclick="checkIP()">↻ Refresh</button></div></div><div class="muted" id="ipVersion">IP version: —</div></div>
+<div class="card"><div class="card-label">ISP / Provider</div><div class="value" id="isp">—</div><div class="muted">Internet service provider</div></div>
+<div class="card"><div class="card-label">ASN Number</div><div class="ip-line"><div class="value" id="asn">—</div><button class="small-btn" onclick="copyValue('asn')">Copy</button></div><div class="muted">Autonomous System Number</div></div>
+<div class="card"><div class="card-label">ASN Organization</div><div class="value" id="asnOrg">—</div></div>
+<div class="card"><div class="card-label">Connection Type</div><div class="value" id="connection">—</div></div>
+</section>
+<div class="section-head"><h3>LOCATION INFORMATION</h3><span class="subtle">Approximate IP geolocation</span></div>
+<section class="grid">
+<div class="card"><div class="card-label">City</div><div class="value" id="city">—</div></div><div class="card"><div class="card-label">State / Province</div><div class="value" id="state">—</div></div><div class="card"><div class="card-label">Country</div><div class="value" id="country">—</div></div><div class="card"><div class="card-label">Country Code</div><div class="value" id="countryCode">—</div></div><div class="card"><div class="card-label">ZIP / Postal Code</div><div class="value" id="postal">—</div></div><div class="card"><div class="card-label">Timezone</div><div class="value" id="timezone">—</div></div><div class="card"><div class="card-label">Latitude</div><div class="value" id="latitude">—</div></div><div class="card"><div class="card-label">Longitude</div><div class="value" id="longitude">—</div></div>
+</section>
+<div class="section-head"><h3>PROXY & NETWORK DETECTION</h3><span class="subtle">Provider-based classification</span></div>
+<section class="card"><div class="detection">
+<div class="detect"><div class="name">Residential IP</div><div id="residential" class="status na">N/A</div></div>
+<div class="detect"><div class="name">Datacenter IP</div><div id="datacenter" class="status na">N/A</div></div>
+<div class="detect"><div class="name">Mobile IP</div><div id="mobile" class="status na">N/A</div></div>
+<div class="detect"><div class="name">VPN</div><div id="vpn" class="status na">N/A</div></div>
+<div class="detect"><div class="name">Proxy</div><div id="proxy" class="status na">N/A</div></div>
+<div class="detect"><div class="name">Hosting</div><div id="hosting" class="status na">N/A</div></div>
+</div><div class="muted" style="margin-top:14px" id="classification">Classification: N/A · Risk: N/A</div></section>
+<div class="section-head"><h3>NETWORK STATUS</h3></div><section class="grid"><div class="card"><div class="card-label">Network Status</div><div class="value"><span class="status good" id="networkStatus">Waiting</span></div></div><div class="card"><div class="card-label">Geolocation Source</div><div class="value" id="geoSource">ipwho.is</div></div><div class="card"><div class="card-label">Intelligence Source</div><div class="value" id="intelSource">—</div><div class="muted" id="intelNote">—</div></div></section>
+<footer class="footer">HAFIZH RESIDENTIAL PROXY CHECKER · IP locations are approximate and classifications depend on provider coverage.</footer>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+function setText(id, value){ $(id).textContent = value ?? "N/A"; }
+function setStatus(id, value){
+  const el=$(id); el.textContent=value || "N/A"; el.className="status";
+  if(value==="Detected") el.classList.add("bad");
+  else if(value==="Not detected") el.classList.add("good");
+  else el.classList.add("na");
+}
+async function checkIP(){
+  const btn=$("checkBtn"), error=$("error"), input=$("ipInput").value.trim();
+  error.style.display="none"; btn.disabled=true; btn.innerHTML='<span class="loader"></span>Checking';
+  $("networkStatus").textContent="Checking";
+  try{
+    const url="/api/check"+(input?"?ip="+encodeURIComponent(input):"");
+    const response=await fetch(url);
+    const data=await response.json();
+    if(!response.ok) throw new Error(data.error || "Request failed");
+    setText("ip",data.ip); setText("ipVersion", "IP version: "+data.ipVersion);
+    setText("isp",data.network.isp); setText("asn",data.network.asn);
+    setText("asnOrg",data.network.asnOrganization); setText("connection",data.network.connectionType);
+    for(const [key,id] of Object.entries({city:"city",state:"state",country:"country",countryCode:"countryCode",postal:"postal",timezone:"timezone",latitude:"latitude",longitude:"longitude"})) setText(id,data.location[key]);
+    for(const key of ["residential","datacenter","mobile","vpn","proxy","hosting"]) setStatus(key,data.detection[key]);
+    setText("classification","Classification: "+data.detection.classification+" · Risk: "+data.detection.risk);
+    setText("intelSource",data.providers.intelligence); setText("intelNote",data.providers.intelligenceNote);
+    setText("geoSource",data.providers.geolocation);
+    $("networkStatus").textContent=data.network.status; $("networkStatus").className="status good";
+    setText("checkedAt","Checked "+new Date(data.checkedAt).toLocaleTimeString());
+  }catch(e){
+    error.textContent=e.message; error.style.display="block";
+    $("networkStatus").textContent="Check failed"; $("networkStatus").className="status bad";
+  }finally{btn.disabled=false;btn.textContent="Check IP ↗";}
+}
+async function copyValue(id){
+  const value=$(id).textContent;
+  if(!value || value==="—" || value==="N/A") return;
+  try{await navigator.clipboard.writeText(value); const old=$(id).textContent; $(id).textContent="Copied!"; setTimeout(()=>$(id).textContent=old,900);}
+  catch{alert("Clipboard access unavailable. Please copy manually.");}
+}
+$("ipInput").addEventListener("keydown",e=>{if(e.key==="Enter")checkIP();});
+checkIP();
+</script></body></html>
